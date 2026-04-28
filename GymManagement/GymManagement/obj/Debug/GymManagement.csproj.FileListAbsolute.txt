@@ -1,0 +1,11 @@
+C:\Users\fares\Desktop\GymManagement\GymManagement\bin\Debug\GymManagement.exe.config
+C:\Users\fares\Desktop\GymManagement\GymManagement\bin\Debug\GymManagement.exe
+C:\Users\fares\Desktop\GymManagement\GymManagement\bin\Debug\GymManagement.pdb
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.csproj.AssemblyReference.cache
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.LoginForm.resources
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.MainForm.resources
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.Properties.Resources.resources
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.csproj.GenerateResource.cache
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.csproj.CoreCompileInputs.cache
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.exe
+C:\Users\fares\Desktop\GymManagement\GymManagement\obj\Debug\GymManagement.pdb

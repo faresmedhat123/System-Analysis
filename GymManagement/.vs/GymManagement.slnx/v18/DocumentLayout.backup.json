@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fares\\Desktop\\GymManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC462020-FBFF-445B-88C5-4866700850AB}|GymManagement\\GymManagement.csproj|C:\\Users\\fares\\Desktop\\GymManagement\\gymmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AC462020-FBFF-445B-88C5-4866700850AB}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC462020-FBFF-445B-88C5-4866700850AB}|GymManagement\\GymManagement.csproj|C:\\Users\\fares\\Desktop\\GymManagement\\gymmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC462020-FBFF-445B-88C5-4866700850AB}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC462020-FBFF-445B-88C5-4866700850AB}|GymManagement\\GymManagement.csproj|c:\\users\\fares\\desktop\\gymmanagement\\gymmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AC462020-FBFF-445B-88C5-4866700850AB}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\fares\\Desktop\\GymManagement\\GymManagement\\MainForm.cs",
+              "RelativeDocumentMoniker": "GymManagement\\MainForm.cs",
+              "ToolTip": "C:\\Users\\fares\\Desktop\\GymManagement\\GymManagement\\MainForm.cs [Design]",
+              "RelativeToolTip": "GymManagement\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T09:51:37.97Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\fares\\Desktop\\GymManagement\\GymManagement\\MainForm.cs",
+              "RelativeDocumentMoniker": "GymManagement\\MainForm.cs",
+              "ToolTip": "C:\\Users\\fares\\Desktop\\GymManagement\\GymManagement\\MainForm.cs",
+              "RelativeToolTip": "GymManagement\\MainForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:11:59.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\fares\\Desktop\\GymManagement\\GymManagement\\LoginForm.cs",
+              "RelativeDocumentMoniker": "GymManagement\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\fares\\Desktop\\GymManagement\\GymManagement\\LoginForm.cs [Design]",
+              "RelativeToolTip": "GymManagement\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T09:37:44.823Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
